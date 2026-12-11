@@ -1,0 +1,14 @@
+# 训练产物与临时文件
+logs/
+dataset/
+*.log
+__pycache__/
+.venv/
+venv/
+
+# 本地测试音频
+test_audio/
+output/
+*.tmp
+.DS_Store
+Thumbs.db
