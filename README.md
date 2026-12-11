@@ -24,10 +24,17 @@ RVC（Retrieval-based Voice Conversion）v2 语音转换模型，音色：**七*
 
 | 文件 | 用途 |
 | --- | --- |
-| `xiaoqi.pth` | 主模型权重，必需 |
-| `added_IVF2051_Flat_nprobe_1_xiaoqi_v2.index` | 特征检索索引，提升音色相似度，建议加载 |
+| [`xiaoqi.pth`](https://github.com/bydsmg/xiaoqi-rvc-model/releases/download/v1.0.0/xiaoqi.pth) | 主模型权重，必需 |
+| [`added_IVF2051_Flat_nprobe_1_xiaoqi_v2.index`](https://github.com/bydsmg/xiaoqi-rvc-model/releases/download/v1.0.0/added_IVF2051_Flat_nprobe_1_xiaoqi_v2.index) | 特征检索索引，提升音色相似度，建议加载 |
 
 两个文件都在 **Releases** 里下载（仓库不直接托管大文件）。
+
+| 文件 | 大小 | SHA256 |
+| --- | --- | --- |
+| `xiaoqi.pth` | 52.7 MB | `ae3db19d250a81ea3cec93db15970375c22480455e2efbf0d3e59cacb88a7b7b` |
+| `*.index` | 241.1 MB | `0c9040fa5fd49a66ad4751247cca05aa9ccfddece932b7248d9c03a1479c72fc` |
+
+> 下载后建议核对哈希：`certutil -hashfile xiaoqi.pth SHA256`
 
 ## 使用方法 / Usage
 
